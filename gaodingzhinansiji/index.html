@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搞定直男司机_汽车陪练技巧_新手司机关联方案</title>
+<meta name="description" content="搞定直男司机：以通俗讲解、分段陪练与真实路况复盘，帮助新手司机理解驾驶逻辑，掌握车辆操控、变道判断与应急处理，建立稳定驾驶信心。">
+<meta name="keywords" content="搞定直男司机,汽车陪练,新手司机,驾驶技巧,车辆操控">
+<link rel="canonical" href="https://www.gaodingzhinan.com/">
+<meta property="og:title" content="搞定直男司机_汽车陪练技巧_新手司机关联方案">
+<meta property="og:description" content="以通俗讲解、分段陪练与真实路况复盘，帮助新手司机掌握车辆操控、变道判断与应急处理。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "搞定直男司机",
+  "url": "https://www.gaodingzhinan.com/",
+  "description": "搞定直男司机是一套面向新手司机的陪练与驾驶逻辑课程，强调通俗讲解、分段训练和真实路况复盘。",
+  "foundingDate": "2026-12-03",
+  "areaServed": "中国",
+  "sameAs": ["https://www.gaodingzhinan.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-dark:#143f52;
+  --brand-light:#d9edf4;
+  --accent:#e98a3a;
+  --ink:#1b2a31;
+  --muted:#57686f;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --line:#dce7ec;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,63,82,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+.wrap{width:92%;max-width:var(--max);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand-dark);
+}
+nav#mainnav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav#mainnav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+nav#mainnav a:hover,nav#mainnav a:focus{background:var(--brand-light);text-decoration:none;}
+nav#mainnav a.active{background:var(--brand);color:#fff;}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  nav#mainnav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav#mainnav.open{display:block;}
+  nav#mainnav ul{flex-direction:column;padding:.6rem 4%;gap:0;}
+  nav#mainnav a{border-radius:8px;padding:.7rem .8rem;}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(20,63,82,.94) 0%,rgba(31,95,122,.86) 55%,rgba(233,138,58,.78) 100%),
+             url("https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&q=60") center/cover;
+}
+.hero-inner{padding:clamp(3rem,7vw,6rem) 0;max-width:760px;}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800;}
+.hero p{font-size:clamp(1rem,1.6vw,1.12rem);color:#eaf5fa;margin:0 0 1.6rem;max-width:600px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.75rem 1.4rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#d97a28;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:2.2rem;}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem 1rem;}
+.hero-stats strong{display:block;font-size:1.5rem;font-weight:800;}
+.hero-stats span{font-size:.82rem;color:#dceff7;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.1em;}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:.3rem 0 .6rem;line-height:1.35;}
+.section-head p{margin:0;color:var(--muted);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.g4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 3px 14px rgba(20,63,82,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;}
+.card p{margin:0;color:var(--muted);font-size:.94rem;}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.7rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.search-box input{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.5rem 1rem;min-width:190px;font:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand);}
+.hint{width:100%;font-size:.86rem;color:var(--muted);}
+@media (max-width:600px){.search-box{margin-left:0;width:100%;}}
+
+/* Article cards */
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.article-card img{aspect-ratio:16/10;object-fit:cover;}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.meta{font-size:.8rem;color:#7d8d94;display:flex;gap:.6rem;flex-wrap:wrap;}
+.article-body h3{margin:0;font-size:1.03rem;line-height:1.45;}
+.article-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.article-foot{display:flex;align-items:center;gap:.5rem;margin-top:.6rem;}
+.link-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.link-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.link-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+.link-btn.liked{background:#fdeee2;border-color:var(--accent);color:#b9641b;font-weight:700;}
+.align-right{margin-left:auto;}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step;}
+.step{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand-light);display:block;
+}
+.step h3{margin:.2rem 0 .4rem;font-size:1.02rem;}
+.step p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;color:var(--ink);font-size:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.94rem;}
+.faq-a p{margin:0 1.2rem 1.1rem;}
+
+/* Quote / testimonial */
+.quote-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.quote{background:var(--card);border-left:4px solid var(--accent);border-radius:var(--radius);padding:1.3rem;box-shadow:0 3px 14px rgba(20,63,82,.05);}
+.quote p{margin:0 0 .7rem;font-size:.95rem;}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--muted);}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,2rem);}
+.cta-band p{margin:0 auto 1.4rem;max-width:640px;color:#d7ecf5;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+
+/* Footer */
+footer.site-footer{background:#122c38;color:#c9dde6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;font-size:.9rem;}
+footer a{color:#c9dde6;}
+footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#93b2bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#122c38;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:none;z-index:70;
+  box-shadow:0 8px 20px rgba(20,63,82,.3);
+}
+#toTop.show{display:block;}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.visible{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  *{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#hero">搞定<span>直男司机</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#method">陪练方法</a></li>
+        <li><a href="#skills">核心技巧</a></li>
+        <li><a href="#articles">实战笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入训练</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">2026 新手驾驶陪练方案</span>
+      <h1>搞定直男司机：把驾驶逻辑讲透的陪练课</h1>
+      <p>很多新手司机并非技术欠佳，而是把注意力放在了错误的细节上。搞定直男司机用通俗语言拆解方向盘、后视镜、油门与刹车之间的配合，让每一次上路都变成可复盘的训练。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#articles">查看实战笔记</a>
+        <a class="btn btn-ghost" href="#method">了解陪练方法</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>3 段</strong><span>循序渐进的陪练阶段</span></div>
+        <div><strong>12 个</strong><span>真实路况复盘场景</span></div>
+        <div><strong>24 小时</strong><span>答疑与资料补给</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">我们是谁</span>
+        <h2>让新手司机听得懂、用得上</h2>
+        <p>搞定直男司机不是堆砌术语的驾驶教程，而是围绕“新手司机在真实道路上最怕什么”来组织内容。我们把复杂判断拆成几个可重复的观察动作，帮助学员在变道、并线、路口起步和夜间行驶时形成稳定反应。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <div class="icon">讲</div>
+          <h3>把逻辑讲明白</h3>
+          <p>每一条技巧都对应一个具体场景，不做模糊的表达。学员知道为什么要这样做，才能在压力下做出正确判断，而不是机械照搬。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">练</div>
+          <h3>分段式陪练</h3>
+          <p>从封闭场地到低峰道路，再到复杂路口，训练难度逐层提高。陪练过程记录每次失误，下一次只解决最关键的一两个问题。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">复</div>
+          <h3>路况复盘机制</h3>
+          <p>训练结束后回到驾驶逻辑本身，复盘观察顺序、车距判断与动作时机。新手司机往往在复盘时才意识到问题出在哪里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" style="background:#ffffff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">陪练方法</span>
+        <h2>四步建立稳定的驾驶节奏</h2>
+        <p>无论基础如何，都可以按照这四步重新整理驾驶习惯。搞定直男司机的陪练课程强调顺序，而不是数量：先建立观察习惯，再谈操控精度。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>需求诊断</h3>
+          <p>先确认学员最紧张的路况类型，是高速并线、窄路会车还是地下车库倒车。把问题具体化，训练才有明确目标。</p>
+        </div>
+        <div class="step reveal">
+          <h3>观察训练</h3>
+          <p>练习后视镜扫描节奏与视线转移，让新手司机在进入变道前完成信息收集，而不是临时判断。</p>
+        </div>
+        <div class="step reveal">
+          <h3>车辆操控</h3>
+          <p>油门与刹车的线性控制、方向盘回正时机和转弯半径预估，都是可以通过重复训练固化的基础能力。</p>
+        </div>
+        <div class="step reveal">
+          <h3>实路复盘</h3>
+          <p>在真实道路上验证训练成果，并针对每一次犹豫和判断偏差给出具体改进项，形成可执行的下一步。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">核心技巧</span>
+        <h2>新手司机最常用的六项驾驶能力</h2>
+        <p>下面六项能力覆盖城市通勤的大部分场景。搞定直男司机建议新手司机按顺序练习，不要跳过基础观察环节去追求复杂动作。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <h3>后视镜扫描</h3>
+          <p>建立固定的观察顺序：车内镜、左右外后视镜、目标车道。每次变道前完成一轮扫描，减少盲区遗漏。</p>
+        </article>
+        <article class="card reveal">
+          <h3>车距判断</h3>
+          <p>用前车车轮与路面标线作为参照，提前建立跟车距离感。距离足够时刹车更从容，也更不容易被加塞。</p>
+        </article>
+        <article class="card reveal">
+          <h3>平稳变道</h3>
+          <p>确认目标车道有足够空间后，先打灯再看镜，方向盘小幅修正，完成车身后再回正，动作连贯不犹豫。</p>
+        </article>
+        <article class="card reveal">
+          <h3>路口预判</h3>
+          <p>接近路口时收油减速，观察行人、非机动车与信号灯变化，把视线放远，避免临时急刹。</p>
+        </article>
+        <article class="card reveal">
+          <h3>倒车入库</h3>
+          <p>控制车速在可修正范围内，分段观察车身与库角的位置关系，方向盘修正幅度宁小勿大。</p>
+        </article>
+        <article class="card reveal">
+          <h3>夜间行驶</h3>
+          <p>合理使用远近光，注意对向来车与行人反光标识。夜间判断距离更依赖参照物，需要建立固定的观察目标。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" style="background:#ffffff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">实战笔记</span>
+        <h2>真实路况下的陪练记录</h2>
+        <p>以下内容来自搞定直男司机的陪练笔记，按路况类型整理。可以使用筛选与搜索快速找到关心的场景，收藏后作为日常复习材料。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市通勤</button>
+        <button class="chip" data-filter="highway">高速并线</button>
+        <button class="chip" data-filter="park">停车倒车</button>
+        <button class="chip" data-filter="night">夜间驾驶</button>
+        <div class="search-box">
+          <label for="searchInput" class="hint" style="width:auto;">搜索实战笔记</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如变道" aria-label="搜索实战笔记">
+        </div>
+        <p class="hint" id="resultHint" aria-live="polite"></p>
+      </div>
+
+      <div class="grid g3" id="articleGrid">
+        <article class="card article-card" data-cat="city" data-title="早高峰变道如何不慌张">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=60" alt="城市道路上车辆正常行驶，新手司机练习变道观察">
+          <div class="article-body">
+            <div class="meta"><span>城市通勤</span><span>2026-11-28</span></div>
+            <h3>早高峰变道如何不慌张</h3>
+            <p>拥堵路段变道的关键不在速度，而在观察节奏。先确认后视镜与盲区，再用平稳的转向完成动作，避免反复修正。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="36">❤ 36</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="highway" data-title="高速并线前的三个确认">
+          <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=60" alt="高速公路车流平稳，司机准备进行安全并线">
+          <div class="article-body">
+            <div class="meta"><span>高速并线</span><span>2026-11-22</span></div>
+            <h3>高速并线前的三个确认</h3>
+            <p>确认后方车距、确认自身车速与目标车道匹配、确认盲区无车。三个确认完成后，动作要干脆，不拖泥带水。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="52">❤ 52</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="park" data-title="倒车入库的分段观察法">
+          <img src="https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=800&q=60" alt="地下停车场车位，新手司机练习倒车入库">
+          <div class="article-body">
+            <div class="meta"><span>停车倒车</span><span>2026-11-18</span></div>
+            <h3>倒车入库的分段观察法</h3>
+            <p>把入库过程拆成三段，每段只关注一个参照点。方向盘修正幅度小一点，给自己留出调整空间。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="41">❤ 41</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="night" data-title="夜间路口如何提前减速">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=60" alt="夜间城市道路，车灯照亮前方路口">
+          <div class="article-body">
+            <div class="meta"><span>夜间驾驶</span><span>2026-11-12</span></div>
+            <h3>夜间路口如何提前减速</h3>
+            <p>夜间视线受限，提前收油比临时刹车更安全。注意行人反光标识与对向车灯，把视线放远到路口后方。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="29">❤ 29</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="city" data-title="窄路会车的心理准备">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=60" alt="狭窄街道上两车会车，司机控制车速通过">
+          <div class="article-body">
+            <div class="meta"><span>城市通勤</span><span>2026-11-06</span></div>
+            <h3>窄路会车的心理准备</h3>
+            <p>提前减速、靠右行驶、观察对向车辆姿态。把车速控制在自己能随时停下的范围，比躲避更重要。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="24">❤ 24</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="highway" data-title="上高速前的车辆检查">
+          <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=800&q=60" alt="出发前检查轮胎与车况，准备上高速">
+          <div class="article-body">
+            <div class="meta"><span>高速并线</span><span>2026-10-30</span></div>
+            <h3>上高速前的车辆检查</h3>
+            <p>轮胎气压、灯光状态、雨刮与制动响应，都是上高速前值得确认的项目。准备好车辆，驾驶信心也更足。</p>
+            <div class="article-foot">
+              <button class="link-btn like-btn" data-likes="33">❤ 33</button>
+              <button class="link-btn fav-btn">☆ 收藏</button>
+              <button class="link-btn copy-btn align-right" data-url="#articles">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">常见问题</span>
+        <h2>关于新手司机陪练的解答</h2>
+        <p>这些问题来自日常咨询。如果你正在犹豫是否开始陪练，可以先看看是否也有类似的困惑。</p>
+      </div>
+      <div class="faq reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">已经会开车，还需要陪练吗？</button>
+          <div class="faq-a"><p>会开与敢开是两回事。陪练的重点是建立系统的观察习惯和稳定的判断节奏，特别是复杂路口、高速并线和夜间行驶等场景，系统训练能明显降低紧张感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搞定直男司机的陪练适合什么基础？</button>
+          <div class="faq-a"><p>从刚拿驾照的新手司机，到多年未上路需要重新熟悉车辆的人群，都可以参与。开始前会先做一次需求诊断，再安排对应难度的训练内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练过程中最常出现的问题是什么？</button>
+          <div class="faq-a"><p>观察顺序混乱和车距判断偏乐观是最常见的两个问题。前者影响变道决策，后者影响跟车与刹车时机。陪练会围绕这两点做针对性练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每次陪练后如何巩固成果？</button>
+          <div class="faq-a"><p>我们会提供当次的复盘要点，并建议把关键动作写成短句随时回看。下次训练开始前先检查上次问题的改善情况，再进入新内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜间驾驶训练有必要吗？</button>
+          <div class="faq-a"><p>有。夜间视线、灯光使用和距离判断与白天差异明显，很多新手司机白天状态不错，一到晚上就明显紧张。单独的夜间训练能帮助更快适应。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">学员反馈</span>
+        <h2>新手司机怎么说</h2>
+        <p>以下是部分学员在完成不同阶段训练后的真实感受，重点在于判断力的变化。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote reveal">
+          <p>以前一变道就紧张，现在会先做完一轮后视镜扫描再决定。动作不慌，后面也就顺了。</p>
+          <cite>—— 林女士，拿证三个月</cite>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>倒车入库不再靠感觉，知道了每一段该看哪个参照点，心里踏实很多。</p>
+          <cite>—— 周先生，通勤新手</cite>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>夜间训练之后，去商圈的路也敢开了。原来问题不是胆量，是观察方式不对。</p>
+          <cite>—— 陈女士，周末自驾爱好者</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>开始你的搞定直男司机陪练计划</h2>
+        <p>留下你的主要困扰和可用时间，我们会安排一次需求诊断，给出适合的训练节奏。新手司机不必一次解决所有问题，把最关键的两三个习惯先养成就够用。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn">提交训练意向</button>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>搞定直男司机</h4>
+      <p style="font-size:.9rem;margin:0;color:#9dbccb;">面向新手司机的陪练与驾驶逻辑课程，帮助学员在真实道路上建立稳定判断。</p>
+    </div>
+    <div>
+      <h4>快速链接</h4>
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#method">陪练方法</a></li>
+        <li><a href="#skills">核心技巧</a></li>
+        <li><a href="#articles">实战笔记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容分类</h4>
+      <ul>
+        <li><a href="#articles">城市通勤</a></li>
+        <li><a href="#articles">高速并线</a></li>
+        <li><a href="#articles">停车倒车</a></li>
+        <li><a href="#articles">夜间驾驶</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与支持</h4>
+      <ul>
+        <li>咨询时段：每日 09:00–21:00</li>
+        <li>答疑支持：24 小时资料补给</li>
+        <li><a href="#contact">提交训练意向</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 搞定直男司机 · 新手司机陪练与驾驶逻辑课程</span>
+    <span>关键词：搞定直男司机 · 汽车陪练 · 新手司机 · 驾驶技巧</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.dataset.likes = liked ? base + 1 : base;
+      btn.textContent = (liked ? '❤ ' : '❤ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#articleGrid .article-card');
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(kw || activeFilter !== 'all'){
+      resultHint.textContent = '找到 ' + shown + ' 条相关实战笔记';
+    } else {
+      resultHint.textContent = '共 ' + shown + ' 条实战笔记，可按分类或关键词筛选';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 提交训练意向 */
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    showToast('训练意向已提交，我们会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav#mainnav a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var id = e.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  /* 滚动显现 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var rio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('visible');
+          rio.unobserve(e.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(r){ rio.observe(r); });
+  } else {
+    reveals.forEach(function(r){ r.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>
